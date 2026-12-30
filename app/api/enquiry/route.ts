@@ -9,7 +9,7 @@ const enquirySchema = z.object({
   stockItemId: z.string().optional(),
   name: z.string().min(1),
   company: z.string().optional(),
-  email: z.string().email(),
+  email: z.email(),
   phone: z.string().optional(),
   message: z.string().min(1),
   attachments: z.array(z.string()).optional(),
