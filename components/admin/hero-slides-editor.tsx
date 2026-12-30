@@ -404,7 +404,7 @@ function ImageField({
   hint: string;
   url: string;
   uploading: boolean;
-  inputRef: RefObject<HTMLInputElement>;
+  inputRef: RefObject<HTMLInputElement | null>;
   onPick: () => void;
   onFiles: (files: FileList | null) => void;
   onRemove: () => void;

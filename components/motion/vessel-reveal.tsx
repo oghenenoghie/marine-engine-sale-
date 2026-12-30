@@ -17,7 +17,7 @@ export function VesselReveal({ className }: { className?: string }) {
     visible: (i: number) => ({
       pathLength: 1,
       opacity: 1,
-      transition: { pathLength: { delay: i * 0.12, duration: 1, ease: [0.65, 0, 0.35, 1] }, opacity: { delay: i * 0.12, duration: 0.3 } },
+      transition: { pathLength: { delay: i * 0.12, duration: 1, ease: [0.65, 0, 0.35, 1] as const }, opacity: { delay: i * 0.12, duration: 0.3 } },
     }),
   };
 

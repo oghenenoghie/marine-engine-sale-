@@ -1,3 +1,5 @@
+import type { JSX } from "react";
+
 export type IconProps = { className?: string };
 export type IconComponent = (props: IconProps) => JSX.Element;
 
